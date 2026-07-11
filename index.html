@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Azlhan Yudira Putra</title>
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth}
+    body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',system-ui,sans-serif;line-height:1.7;color:#e0e0e0;background:#0a0a0f}
+    .container{max-width:900px;margin:0 auto;padding:0 24px}
+    .hero{min-height:100vh;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#0a0a0f 0%,#1a1a2e 50%,#0f0f1a 100%);position:relative;overflow:hidden}
+    .hero::before{content:'';position:absolute;width:600px;height:600px;background:radial-gradient(circle,rgba(79,195,247,.06) 0%,transparent 70%);top:-200px;right:-200px;pointer-events:none}
+    .hero-inner{text-align:center;position:relative;z-index:1}
+    .avatar-wrap{width:160px;height:160px;border-radius:50%;margin:0 auto 28px;background:linear-gradient(135deg,#4fc3f7,#0d47a1);padding:3px}
+    .avatar{width:100%;height:100%;border-radius:50%;object-fit:cover;background:#1a1a2e;display:flex;align-items:center;justify-content:center;font-size:3.5rem}
+    .hero h1{font-size:2.8rem;font-weight:800;margin-bottom:8px;background:linear-gradient(135deg,#fff,#4fc3f7);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+    .hero .tagline{font-size:1.1rem;color:#888;margin-bottom:20px}
+    .hero .desc{font-size:.95rem;color:#666;max-width:480px;margin:0 auto 32px;line-height:1.8}
+    .hero .desc span{color:#4fc3f7}
+    .social a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,.05);color:#888;text-decoration:none;margin:0 6px;font-size:1.2rem;transition:all .3s}
+    .social a:hover{background:#4fc3f7;color:#0a0a0f;transform:translateY(-3px)}
+    .scroll-down{position:absolute;bottom:30px;left:50%;transform:translateX(-50%);color:#444;font-size:.8rem;animation:bounce 2s infinite}
+    @keyframes bounce{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(8px)}}
+    section{padding:80px 0}
+    .section-title{font-size:1.6rem;font-weight:700;margin-bottom:8px;display:flex;align-items:center;gap:10px}
+    .section-title .num{color:#4fc3f7;font-size:1rem;font-weight:400}
+    .section-line{width:40px;height:3px;background:#4fc3f7;border-radius:2px;margin-bottom:32px}
+    .skill-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+    .skill-tag{background:rgba(79,195,247,.08);border:1px solid rgba(79,195,247,.15);border-radius:8px;padding:10px 16px;text-align:center;font-size:.85rem;color:#ccc;transition:all .2s}
+    .skill-tag:hover{background:rgba(79,195,247,.15);border-color:#4fc3f7;color:#4fc3f7;transform:translateY(-2px)}
+    .project-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+    .project-card{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.06);border-radius:12px;padding:24px;transition:all .3s}
+    .project-card:hover{border-color:rgba(79,195,247,.2);transform:translateY(-4px);background:rgba(79,195,247,.04)}
+    .project-card h3{font-size:1.05rem;margin-bottom:6px;color:#fff}
+    .project-card p{font-size:.85rem;color:#666;line-height:1.6}
+    .project-card .stack{margin-top:12px;display:flex;flex-wrap:wrap;gap:6px}
+    .project-card .stack span{font-size:.7rem;background:rgba(79,195,247,.1);color:#4fc3f7;padding:2px 10px;border-radius:12px}
+    .contact-area{background:rgba(255,255,255,.02);border-radius:12px;padding:32px;text-align:center;border:1px solid rgba(255,255,255,.06)}
+    .contact-area p{color:#888;margin-bottom:20px}
+    .contact-area .btn{display:inline-block;background:#4fc3f7;color:#0a0a0f;padding:12px 32px;border-radius:8px;text-decoration:none;font-weight:600;transition:all .2s}
+    .contact-area .btn:hover{transform:translateY(-2px);box-shadow:0 6px 20px rgba(79,195,247,.3)}
+    .contact-area .btn-ghost{background:transparent;border:1px solid rgba(255,255,255,.1);color:#ccc;margin-left:10px}
+    .contact-area .btn-ghost:hover{background:rgba(255,255,255,.05);color:#fff;box-shadow:none}
+    footer{text-align:center;padding:24px 0;color:#444;font-size:.8rem;border-top:1px solid rgba(255,255,255,.04)}
+    @media(max-width:600px){.hero h1{font-size:2rem}}
+  </style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div class="avatar-wrap">
+      <div class="avatar">🧑‍🦲</div>
+    </div>
+    <h1>Azlhan Yudira Putra</h1>
+    <p class="tagline">Botak & Kurus Tapi Keras Kepala 🔥</p>
+    <p class="desc">
+      Scorang anak <span>kurus</span> berkepala <span>botak</span> yg suka ngoding,
+      ngoprek, dan gak gampang nyerah. Front-end enthusiast. Hidup di terminal.
+    </p>
+    <div class="social">
+      <a href="https://github.com" target="_blank" title="GitHub">🐙</a>
+      <a href="https://instagram.com" target="_blank" title="Instagram">📸</a>
+      <a href="https://wa.me/6281234567890" target="_blank" title="WhatsApp">💬</a>
+    </div>
+  </div>
+  <div class="scroll-down">↓ scroll</div>
+</section>
+
+<div class="container">
+
+<section id="tentang">
+  <h2 class="section-title"><span class="num">01.</span> Tentang</h2>
+  <div class="section-line"></div>
+  <p style="color:#888;max-width:600px;font-size:.95rem">
+    Azlhan Yudira Putra. Cowok kurus, kepala botak (bukan botak karena usia — emang sengaja). 
+    Dari kecil udah akrab sama komputer. Sekarang fokus bikin website, main code, 
+    dan ngopi sambil debug. Gak butuh rambut buat jadi <span style="color:#4fc3f7">front-end developer</span>.
+  </p>
+</section>
+
+<section id="skill">
+  <h2 class="section-title"><span class="num">02.</span> Skill</h2>
+  <div class="section-line"></div>
+  <div class="skill-grid">
+    <div class="skill-tag">HTML/CSS</div>
+    <div class="skill-tag">JavaScript</div>
+    <div class="skill-tag">React</div>
+    <div class="skill-tag">Tailwind</div>
+    <div class="skill-tag">Git</div>
+    <div class="skill-tag">Linux</div>
+    <div class="skill-tag">Node.js</div>
+    <div class="skill-tag">Figma</div>
+  </div>
+</section>
+
+<section id="proyek">
+  <h2 class="section-title"><span class="num">03.</span> Proyek</h2>
+  <div class="section-line"></div>
+  <div class="project-grid">
+    <div class="project-card">
+      <h3>NyuciBersih Laundry</h3>
+      <p>Landing page laundry. Antar jemput, cuci setrika, harga transparan.</p>
+      <div class="stack"><span>HTML</span><span>CSS</span></div>
+    </div>
+    <div class="project-card">
+      <h3>Saifu Finance</h3>
+      <p>Bot catat transaksi otomatis lewat chat. Export PDF + cron reminder.</p>
+      <div class="stack"><span>JavaScript</span><span>Node.js</span><span>Google API</span></div>
+    </div>
+    <div class="project-card">
+      <h3>Portfolio ini</h3>
+      <p>Ya ini. Web portfolio pribadi. Dark mode. No JS needed.</p>
+      <div class="stack"><span>HTML</span><span>CSS</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="kontak">
+  <h2 class="section-title"><span class="num">04.</span> Kontak</h2>
+  <div class="section-line"></div>
+  <div class="contact-area">
+    <p>Mau ngobrol? Butuh project? Atau sekedar ngopi sambil bahas kode?</p>
+    <a href="https://wa.me/6281234567890" class="btn" target="_blank">💬 Chat WA</a>
+    <a href="mailto:azlhan@example.com" class="btn btn-ghost">📧 Email</a>
+  </div>
+</section>
+
+</div>
+
+<footer>
+  <p>© 2026 Azlhan Yudira Putra — Botak, kurus, koding tiap hari.</p>
+</footer>
+
+</body>
+</html>
